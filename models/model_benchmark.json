@@ -1,0 +1,78 @@
+{
+  "best_model": "Gradient Boosting (depth=3)",
+  "leakage_audit": {
+    "raw_rows": 1338,
+    "duplicates_removed": 1,
+    "clean_rows": 1337,
+    "train_rows": 1069,
+    "test_rows": 268,
+    "train_test_overlap": 2,
+    "target_in_features": false,
+    "features_used": [
+      "age",
+      "sex",
+      "bmi",
+      "children",
+      "smoker",
+      "region"
+    ],
+    "pipeline_isolated": true
+  },
+  "models": [
+    {
+      "model": "Gradient Boosting (depth=3)",
+      "train_r2": 87.71,
+      "test_r2": 90.19,
+      "cv_r2_mean": 84.19,
+      "cv_r2_std": 2.44,
+      "mae": 2491.88,
+      "rmse": 4245.19,
+      "risk_acc": 85.82,
+      "gap_r2": -2.48
+    },
+    {
+      "model": "Random Forest (depth=8)",
+      "train_r2": 90.37,
+      "test_r2": 89.93,
+      "cv_r2_mean": 83.99,
+      "cv_r2_std": 2.62,
+      "mae": 2407.46,
+      "rmse": 4301.36,
+      "risk_acc": 85.07,
+      "gap_r2": 0.43
+    },
+    {
+      "model": "Decision Tree (depth=5)",
+      "train_r2": 86.69,
+      "test_r2": 89.55,
+      "cv_r2_mean": 83.11,
+      "cv_r2_std": 2.86,
+      "mae": 2585.56,
+      "rmse": 4381.55,
+      "risk_acc": 83.58,
+      "gap_r2": -2.86
+    },
+    {
+      "model": "Linear Regression",
+      "train_r2": 72.99,
+      "test_r2": 80.69,
+      "cv_r2_mean": 72.28,
+      "cv_r2_std": 2.83,
+      "mae": 4177.05,
+      "rmse": 5956.34,
+      "risk_acc": 78.36,
+      "gap_r2": -7.7
+    },
+    {
+      "model": "Ridge Regression",
+      "train_r2": 72.99,
+      "test_r2": 80.64,
+      "cv_r2_mean": 72.28,
+      "cv_r2_std": 2.8,
+      "mae": 4185.41,
+      "rmse": 5964.28,
+      "risk_acc": 78.36,
+      "gap_r2": -7.65
+    }
+  ]
+}
